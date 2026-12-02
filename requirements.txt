@@ -1,0 +1,12 @@
+streamlit>=1.55
+ultralytics>=8.3
+opencv-python>=4.9
+plotly>=5.20
+torch>=2.2
+torchvision>=0.17
+numpy>=1.26
+scipy>=1.11
+# --- optional: fast CPU inference (scripts/export_model.py) ---
+onnx>=1.16
+onnxruntime>=1.18
+# openvino>=2024.0      # only for --format openvino (Intel CPU / iGPU)
